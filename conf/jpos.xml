@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE JposEntries PUBLIC "-//JavaPOS//DTD//EN"
+                             "jpos/res/jcl.dtd">
+<JposEntries>
+
+    <JposEntry logicalName="CashDrawer">
+        <creation factoryClass="com.northwind.jpos.NorthwindServiceInstanceFactory"
+                  serviceClass="com.northwind.jpos.NorthwindCashDrawerService"/>
+        <vendor name="Northwind Retail Systems" url="https://northwind.example.com"/>
+        <jpos category="CashDrawer" version="1.14"/>
+        <product name="Northwind NW-CD200"
+                 description="Cash drawer with open/close sensor"
+                 url="https://northwind.example.com/nw-cd200"/>
+
+        <prop name="port" type="String" value="/dev/ttyS0"/>
+        <prop name="deviceBus" type="String" value="RS232"/>
+        <prop name="baudRate" type="String" value="9600"/>
+    </JposEntry>
+
+</JposEntries>
